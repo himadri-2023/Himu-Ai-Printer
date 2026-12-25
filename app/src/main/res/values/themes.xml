@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.HimuAiPrinter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0B1F3A</item>
+        <item name="colorPrimaryVariant">#071529</item>
+        <item name="colorSecondary">#1D4ED8</item>
+        <item name="android:statusBarColor">#0B1F3A</item>
+    </style>
+</resources>

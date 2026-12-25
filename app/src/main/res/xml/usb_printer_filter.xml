@@ -1,0 +1,5 @@
+<!-- app/src/main/res/xml/usb_printer_filter.xml -->
+<resources>
+  <!-- USB Device Class 7 = Printer -->
+  <usb-device class="7" />
+</resources>
